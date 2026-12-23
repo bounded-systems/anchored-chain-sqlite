@@ -25,7 +25,7 @@ import the core directly and never pull a database dependency.
 ## Install
 
 ```sh
-bun add @bounded-systems/anchored-chain-sqlite
+bunx jsr add @bounded-systems/anchored-chain-sqlite
 ```
 
 `@bounded-systems/anchored-chain`, `@bounded-systems/cas`, and `drizzle-orm` come

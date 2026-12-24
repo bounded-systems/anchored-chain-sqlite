@@ -1,5 +1,12 @@
 # @bounded-systems/anchored-chain-sqlite
 
+## 0.2.2
+
+### Patch Changes
+
+- d8bf437: Document the full public API. No code change.
+- b193249: Pin `@bounded-systems/anchored-chain` to `^0.2.1` and `@bounded-systems/cas` to `^0.1.2`.
+
 ## 0.2.1
 
 ### Patch Changes
